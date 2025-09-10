@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaira Tandoc - Portfolio</title>
+  <!-- Google Font: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1 class="site-title">Shaira Tandoc</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <!-- Picture with fallback -->
+          <picture>
+            <source srcset="assets/profile.jpg" type="image/jpg">
+            <source srcset="assets/profile.png" type="image/png">
+            <img src="assets/profile.jpg" alt="Shaira Tandoc profile picture" class="profile-img">
+          </picture>
+
+          <p>
+            Hi! I’m <strong>Shaira Tandoc</strong>, a motivated web developer in the making.  
+            I enjoy designing and building clean, creative, and user-friendly websites that bring ideas to life.  
+            My interests include exploring modern web technologies, improving user experience,  
+            and solving challenges through innovative coding solutions.  
+            My goal is to grow consistently in the tech field and contribute projects that create a meaningful impact.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>
+              A personal portfolio website built with HTML and CSS to showcase my skills and projects.
+            </p>
+            <a href="#">View</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>
+              A JavaScript quiz app that allows users to answer multiple-choice questions and track scores.
+            </p>
+            <a href="#">View</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Three</h3>
+            <p>
+              A grocery list CRUD app in React Native with SQLite for data storage and management.
+            </p>
+            <a href="#">View</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <p>© 2025 • <a href="mailto:shairatandoc@gmail.com">shairatandoc@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
